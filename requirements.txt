@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+xgboost
+scipy
+matplotlib
+joblib
+pytest
+mcp[cli]
+fastapi
+uvicorn
+httpx
+langgraph
+langchain-core
+langchain-ollama
+pydantic
